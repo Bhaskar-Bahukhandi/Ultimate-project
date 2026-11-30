@@ -36,3 +36,7 @@ production/session-logs/
 production/session-state/
 .claude/agent-memory/
 docs/consistency-failures.md
+
+# Local tool debris (Python bytecode, MSYS shell crash dumps)
+__pycache__/
+*.stackdump

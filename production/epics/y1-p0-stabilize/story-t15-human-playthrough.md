@@ -2,14 +2,14 @@
 
 > **Epic**: Y1-P0 Stabilize (Sprint 001)
 > **Task ID**: Y1-P0-T15 (`production/plan/_source/Y1-P0.json#Y1-P0-T15`; sprint plan row Y1-P0-T15)
-> **Status**: Ready
+> **Status**: In Progress
 > **Layer**: Release (QA)
 > **Type**: Integration
 > **Estimate**: 3 days (day 1 Act 1, day 2 Chapter 3 to the credits, day 3 fixes and exit checks). Sprint plan slots:
 > Days 0040, 0041, 0043 (27, 28, 30 Nov), with the softlock-fix reserve before them (user decision 2026-11-21:
 > "As planned, 27-30 Nov"; the Chapters 4-10 human pass on Day 0035, 22 Nov, comes first).
 > **Manifest Version**: N/A — `docs/architecture/control-manifest.md` does not exist
-> **Last Updated**: 2026-11-22
+> **Last Updated**: 2026-11-30
 
 ## Context
 
