@@ -4,10 +4,29 @@ How everyone *sounds*. The goal is dialogue that reads like people talking, not 
 explaining itself. Every line in `dialogue/*.dlg` should pass the checklist at the bottom, and the
 dialogue tests check some of these rules automatically (see §5).
 
+## 0. Alive first: clarity, directness, energy
+
+Decided 2026-11-29 from a blind test (`production/qa/voice-ab-2026-11-24/RESULT.md`): in two of
+three scenes the user preferred the original text over both rewrites, because the originals were
+clearer, more direct and had more energy. Where this section conflicts with anything below, this
+section wins.
+
+1. **Clear on first read.** If a player has to decode a line (a clever metaphor, an engineering
+   in-joke, an object standing in for a feeling), rewrite it plainly.
+2. **Big moments are said out loud.** At a turning point (a betrayal, a death, a choice, a reveal),
+   people say what they feel and what they want, directly. Subtext is for quiet scenes.
+3. **Energy is allowed.** Shouting, exclamation marks and one or two words in capitals for emphasis
+   are fine when the character is shouting. SOVEREIGN still never shouts; that's its trait.
+4. **Beat the original or keep it.** A rewrite has to be clearly better than the line it replaces.
+   If it isn't, the original stays. Lines that are already alive get left alone.
+5. **Distinct, not clever.** Characters stay recognisable by *what* they say and how directly they
+   say it, not by puzzles. The habits on the voice cards are seasoning, not a requirement in every
+   line.
+
 ## 1. Rules for everyone
 
-1. **People don't say exactly what they feel.** They deflect, joke and change the subject. Write
-   the subtext and let the player connect it.
+1. **People don't say exactly what they feel, in quiet scenes.** There they deflect, joke and change
+   the subject, and you write the subtext and let the player connect it. At a big moment, see §0.2.
 2. **Write the way people speak.** Use contractions ("I don't know", "it's", "you're"). Full
    formal sentences only when the character *is* formal, and that's a trait (Aldric, the System).
 3. **Questions get question marks.** "Where was I." reads as a flat statement. If deadpan is the
@@ -37,7 +56,7 @@ The source draft leaned on these until every character sounded the same. Each ha
 | "Define ___" | "Define bad." | Use it once per region, maximum (it's Kaelen's at most). |
 | "Apparently" as a whole line | "Apparently." | Kaelen may use it once per chapter. |
 | Everyone does the setup → literal reply → dry closer triad | — | Break the rhythm: interrupt, misunderstand, change the subject. |
-| Characters stating the chapter's theme | "Observation is not permission." | Show it. Someone acts, someone else reacts. |
+| Characters stating the chapter's theme | "Observation is not permission." | Show it. Someone acts, someone else reacts. **Exception (§0.2):** once per scene, at its peak, a character may say the core thing plainly in their own words, e.g. Kaelen (Internal), `ch3_kaelthas_betrayal`: "Maybe that doubt is the only thing standing between me and becoming exactly like him." |
 
 ## 2. Why it reads flat → what we do instead
 
@@ -94,7 +113,7 @@ himself back to the people he's looking for.
   going great. Really."
 - After: "Well, I did. I'd love to know what that makes me. Maybe not today."
 
-**T3. Leak the feeling; don't name it.** A character shows a feeling through a habit, an object or a
+**T3. Leak the feeling; don't name it (quiet scenes only, see §0.2).** A character shows a feeling through a habit, an object or a
 change of subject. At most one named feeling per scene, and naming it should cost the speaker.
 - Before (`fragment_two.dlg:34`): Seraphina: "I wish I didn't. Some nights especially."
 - After: Seraphina: "I wish I didn't. I still count the room before I can sleep."
@@ -102,7 +121,7 @@ change of subject. At most one named feeling per scene, and naming it should cos
 - After: Kaelen: "I'm— I should have—" (Her "For what?" and his "...I don't know." still follow. The
   unfinished apology is canon-true for Act 1: PM 928.)
 
-**T4. Answer sideways.** People dodge, answer the question before last, or talk to someone else.
+**T4. Answer sideways (quiet scenes only, see §0.2).** People dodge, answer the question before last, or talk to someone else.
 - Before (`fragment_two.dlg:19–24`): "A memory? You had that look again." / "Yeah. Another one." /
   "Yours?" / "Yeah. Mine, from before." / "A bad one?" / "I don't know yet. I can't tell from the inside."
 - After: Seraphina: "You had that look again. Like a passenger who's just heard the engines change." /
@@ -455,12 +474,15 @@ All four speak in capitals, are rhythm-exempt, and are never "people talking". W
 
 ### 4.2 Per-scene checklist
 
+0. Read the original and the rewrite aloud. Keep the one that sounds more alive (§0). Is every line
+   clear on first read?
 1. Cover the names. Can you tell every speaker by a habit from their card?
 2. Do the jokes match the stakes? In fear or grief, the joke breaks or costs the speaker.
 3. At most one deadpan closer in the scene, and no setup → reply → closer triad twice.
-4. Are feelings leaked through habits, objects or changes of subject? One named feeling at most.
-5. Does at least one line answer sideways (an interruption, a dodge, an earlier question, someone
-   else entirely)?
+4. Quiet scenes: are feelings leaked through habits, objects or changes of subject? One named
+   feeling at most. Big moments: is the feeling said plainly (§0.2)?
+5. Quiet scenes: does at least one line answer sideways (an interruption, a dodge, an earlier
+   question, someone else entirely)?
 6. Does every NPC appearance carry one lived-in canon detail (trade, body, a named local, food, weather)?
 7. Filler sweep: "Okay / Yeah / Really / Good." openers and doublets are within the caps.
 8. Mechanical diff: only spoken text changed. Flags, conditions, `do`, `=>`, tokens, speakers and
