@@ -1,5 +1,9 @@
 # Sprint 001 — 2026-10-19 to 2026-11-30 (Y1-P0 Stabilize)
 
+> **Closed 2026-11-30:** 31 of 33 Must Haves done. T15 (In Progress; exe built at `797e479`, not yet played) and
+> S16 (Ready) carried to `production/sprints/sprint-002.md`. Should Haves S07, S11 and Nice to Haves S09, S10, S12, S15
+> were not started and return to the Y1-P0 backlog for S16. The Chapters 4–10 human pass (Day 0035) did not happen.
+
 > **Backlog source:** `production/plan/_source/Y1-P0.json` (tasks Y1-P0-T01…T15, S01…S16),
 > scheduled day by day in `production/plan/2026/2026-10.md` and `2026-11.md` (Days 0001–0043).
 > **Deviation from `/sprint-plan`:** no story files exist under `production/epics/`; by user

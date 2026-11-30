@@ -1,6 +1,6 @@
 # Story T15: Phase 0 exit — a human plays New Game to the credits on an exported build
 
-> **Epic**: Y1-P0 Stabilize (Sprint 001)
+> **Epic**: Y1-P0 Stabilize (Sprint 001; carried to Sprint 002, 1–14 Dec 2026)
 > **Task ID**: Y1-P0-T15 (`production/plan/_source/Y1-P0.json#Y1-P0-T15`; sprint plan row Y1-P0-T15)
 > **Status**: In Progress
 > **Layer**: Release (QA)
@@ -103,6 +103,12 @@ combat or NG+ code; each such fix needs the user's explicit approval before it i
 ### Decisions (user)
 
 - **Schedule (2026-11-21, "As planned, 27-30 Nov").**
+- **Moved to Sprint 002 (2026-11-30, "Move to Sprint 002"; "Short exit sprint", "1-14 Dec"):** the 27–28 Nov play
+  days were not used. New estimate 3.5–4 days (Chapter 3 to the credits 1.5–2: no one has fought Chapters 4–10 end to
+  end). Checkpoints: Act 1 by Fri 4 Dec; Chapter 3 to the credits by Wed 9 Dec, or S16 records T15 as carryover.
+  `/qa-plan sprint` runs before day 1. **CI rule ("Local logs stand in"):** while GitHub CI is billing-locked, the full
+  suite on the pinned Godot 4.6.3 stands in for AC-7's CI-dependent exit criteria, with the user's approval; S16
+  carries "CI running again". See `production/sprints/sprint-002.md`.
 - **Readiness gaps (2026-11-22, "Apply the QA-lead rewrites"):** QL-STORY-READY returned GAPS; applied: a pass
   condition per edge check, a softlock definition, AC-6 gated on AC-3's evidence with fail-then-pass logs, AC-7 needing
   PASS or CONCERNS, AC-3's ending card plus a relaunch, save copies, the exe hash, the report path override, tracking
