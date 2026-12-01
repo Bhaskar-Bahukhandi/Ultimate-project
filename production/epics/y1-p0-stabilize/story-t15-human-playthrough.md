@@ -48,8 +48,9 @@ combat or NG+ code; each such fix needs the user's explicit approval before it i
 5. **Route asked for by the plan**: Chapter 1 fight Aldric and spare him; Chapter 2 truth with Seraphina and the medicine
    on time; Chapter 3 onward on a gamepad. Chapters 4-10 are legacy content: note tone and flow breaks for the Y2 cleanup,
    do not fix content.
-6. **Version and suite**: `project.godot` says `config/version="0.1.0"`; the full suite runs with
-   `powershell -File tests/run_phase0_tests.ps1` from `AethelgardPrototype/`.
+6. **Version and suite**: `project.godot` says `config/version="0.1.0"`; the full suite (28 suites incl. the bot) runs with
+   `powershell -File tests/run_all_tests.ps1` from `AethelgardPrototype/`. (Corrected 2026-12-01 from
+   `run_phase0_tests.ps1`, which runs a single suite; found by `/qa-plan sprint`.)
 7. **Report path**: `/playtest-report` writes to `production/qa/playtests/playtest-[date]-[tester].md` by default; this
    story overrides it to `production/qa/playtest-2026-11-phase0.md` (the plan's path). Session logs are gitignored, so
    issues are tracked on GitHub or with `/bug-report`, not in a session log.
@@ -96,7 +97,7 @@ combat or NG+ code; each such fix needs the user's explicit approval before it i
       log shows it failing before the fix and passing after; each fix touching a protected area is approved by the user
       first. The report ends with 0 open softlocks, or names each one left open and why.
 - [ ] AC-7 **Exit checks.** `/smoke-check` passes; the full suite including the bot passes
-      (`powershell -File tests/run_phase0_tests.ps1`, its log saved in `human/`); `/gate-check` against the Phase 0 exit
+      (`powershell -File tests/run_all_tests.ps1`, its log saved in `human/`); `/gate-check` against the Phase 0 exit
       criteria returns PASS or CONCERNS (as the plan asks) and is saved, naming each open softlock if any. A FAIL means
       this story is not Done. The Phase 0 boxes in ROADMAP §5 that are now done are ticked with the user's OK.
 

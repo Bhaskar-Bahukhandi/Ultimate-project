@@ -10,6 +10,14 @@ than it should; quote it) · `good` (a line or moment you liked; quote it).
 
 **Severity**: `blocker` (can't continue) · `major` · `minor`.
 
+## Before you start
+
+- [ ] **Copy the game's save folder somewhere outside the repo** (for example your Desktop):
+      `%APPDATA%\Godot\app_userdata\Aethelgard- The Glitch Sovereign\`. It holds old saves from May and June (slot 2,
+      slot 99). New Game's first autosave replaces slot 99 (the old one becomes its `.bak`), and a backup keeps them
+      safe and makes "load the newest save" unambiguous.
+- [ ] Take a screenshot of the main menu showing `v0.1.0` (save it in this folder).
+
 ## Session
 
 - Date:
